@@ -1,0 +1,23 @@
+services:
+  db:
+    image: postgis/postgis:16-3.4
+    environment:
+      POSTGRES_USER: treegrid
+      POSTGRES_PASSWORD: treegrid
+      POSTGRES_DB: treegrid
+    volumes: [dbdata:/var/lib/postgresql/data]
+  api:
+    build: ./backend
+    environment:
+      DATABASE_URL: postgresql+psycopg://treegrid:treegrid@db:5432/treegrid
+      JWT_SECRET: change-this-to-a-long-random-string-before-real-use
+      DEMO_MODE: "true"
+      ENV: dev
+    depends_on: [db]
+    ports: ["8000:8000"]
+  web:
+    build: ./frontend
+    depends_on: [api]
+    ports: ["8080:80"]
+volumes:
+  dbdata:

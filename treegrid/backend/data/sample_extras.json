@@ -1,0 +1,106 @@
+{
+  "lri": {
+    "soil": "Red sandy loam",
+    "depth": "Deep (over 100 cm)",
+    "texture": "Sandy clay loam",
+    "drainage": "Well drained",
+    "slope": "1-3%",
+    "erosion": "Slight",
+    "capability": "Class II",
+    "suitability": [
+      {
+        "crop": "Coconut",
+        "rating": "Suitable"
+      },
+      {
+        "crop": "Mango",
+        "rating": "Moderately suitable"
+      },
+      {
+        "crop": "Ragi",
+        "rating": "Suitable"
+      },
+      {
+        "crop": "Paddy",
+        "rating": "Marginal"
+      }
+    ]
+  },
+  "fruits": {
+    "farmer_id": "SAMPLE-FID-0001",
+    "linked_land": "1 parcel, 12 acres",
+    "rainfall_7d_mm": 18,
+    "schemes": [
+      {
+        "name": "Sample horticulture subsidy",
+        "status": "Eligible"
+      },
+      {
+        "name": "Sample drip irrigation scheme",
+        "status": "Applied"
+      },
+      {
+        "name": "Sample crop insurance",
+        "status": "Active"
+      }
+    ],
+    "advisories": [
+      "Sample advisory: light rain expected in 2 days, delay fertiliser application.",
+      "Sample advisory: good time to prepare pits before the monsoon."
+    ]
+  },
+  "kisan": {
+    "advisory": {
+      "Coconut": [
+        "Water young palms every 3-4 days in summer.",
+        "Apply organic manure before the monsoon.",
+        "Check the crown for beetle damage every month."
+      ],
+      "default": [
+        "Mulch around young plants to hold moisture.",
+        "Check plants weekly for pests."
+      ]
+    },
+    "mandi": [
+      {
+        "item": "Coconut (per 1000 nuts)",
+        "price": 24500
+      },
+      {
+        "item": "Copra (per quintal)",
+        "price": 12800
+      },
+      {
+        "item": "Ragi (per quintal)",
+        "price": 3900
+      }
+    ],
+    "weather": [
+      {
+        "day": 0,
+        "summary": "31/22 C, light rain"
+      },
+      {
+        "day": 1,
+        "summary": "32/22 C, cloudy"
+      },
+      {
+        "day": 2,
+        "summary": "33/21 C, sunny"
+      },
+      {
+        "day": 3,
+        "summary": "33/21 C, sunny"
+      },
+      {
+        "day": 4,
+        "summary": "32/22 C, showers"
+      }
+    ],
+    "loan": "Sample: pre-approved seasonal credit up to Rs. 30,000 for 120 days from a partner lender.",
+    "rewards": {
+      "points": 120,
+      "next_reward": "Free soil test at 200 points"
+    }
+  }
+}
